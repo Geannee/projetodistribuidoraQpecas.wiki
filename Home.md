@@ -4,5 +4,3 @@ Bem-vindo à documentação oficial. Aqui você encontrará as user stories, req
 ## Índice
 - [Documento de Requisitos de Software](Documento-de-Requisitos-de-Software)
 
-## Objetivo Geral
-
