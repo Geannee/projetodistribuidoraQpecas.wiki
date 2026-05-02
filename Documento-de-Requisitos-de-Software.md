@@ -5,3 +5,4 @@ Documento de Requisitos de Software
 3.Especificação dos requisites funcionais   
 4.Lista de regras de negócio   
 5.Lista de requisitos não funcionais    
+6.Declaração de uso ético e responsável de inteligência artificial   
